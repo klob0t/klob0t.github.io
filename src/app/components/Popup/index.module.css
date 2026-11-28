@@ -1,0 +1,34 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  height: 100dvh;
+  backdrop-filter: blur(1em);
+  background-color: rgba(0, 0, 0, 0.713);
+  justify-content: space-around;
+}
+
+.popup {
+  position: relative;
+  border-radius: 7px;
+  width: 100%;
+  height: 95%;
+  max-width: 1200px;
+  /* We remove padding here because the carousel itself will have it */
+}
+
+.popup img {
+  border-radius: 7px;
+}
+
+.closeButton {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 1010;
+}
